@@ -10,6 +10,7 @@ _Official C++ interface for [GTK](/Libraries/README.md#gtk)_
   [[tar.xz](https://download.gnome.org/sources/gtkmm/2.24/gtkmm-2.24.5.tar.xz)]
 * [glibmm Reference Manual](https://sources.debian.org/data/main/g/glibmm2.4/2.50.0-1/docs/reference/html/index.html) - v2.50 (2016)
   [[tar.xz](https://download.gnome.org/sources/glibmm/2.50/glibmm-2.50.1.tar.xz)]
+* [PHP-GTK2 sample code](https://www.kksou.com/php-gtk2/category/Sample-Codes/) - very similar to gtkmm
 
 ---
 
