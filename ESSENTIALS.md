@@ -107,3 +107,11 @@ int compare_ints(const void * a, const void * b)
 
 size_t strlen(const char * string);  /* returns length; upto but not including null character '\0' */
 ```
+
+
+Compiler Options
+----------------
+
+```
+clang -Weverything -Wno-unsafe-buffer-usage <file(s)>
+```
