@@ -50,6 +50,16 @@
 * [GoogleTest](https://google.github.io/googletest/) - google
 
 
+🔧 Tuning
+---------
+
+* [Agner Fog](https://www.agner.org/optimize)
+  - [Optimizing software in C++](https://www.agner.org/optimize/optimizing_cpp.pdf) (pdf)
+  - [Calling conventions](https://www.agner.org/optimize/calling_conventions.pdf) (pdf)
+* [Performance Ninja](https://github.com/dendibakh/perf-ninja) (class)  
+  [Performance Analysis and Tuning on Modern CPUs](https://github.com/dendibakh/perf-book/releases/download/2.0_release/PerformanceAnalysisAndTuningOnModernCPUs_SecondEdition.pdf) (book)
+
+
 🎓 Tutorial
 -----------
 
