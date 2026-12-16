@@ -45,7 +45,7 @@
 ----------
 
 * [CppUnit](https://freedesktop.org/wiki/Software/cppunit/) - freedesktop
-* [CppUnit Cookbook](https://cppunit.sourceforge.net/doc/cvs/cppunit_cookbook.html)
+* [CppUnit Cookbook](https://web.archive.org/web/20221006004935id_/https://cppunit.sourceforge.net/doc/cvs/cppunit_cookbook.html)
 * [CppUTest](http://cpputest.github.io/) - based on cppunit lite
 * [GoogleTest](https://google.github.io/googletest/) - google
 
