@@ -123,5 +123,9 @@ Compiler Options
 ----------------
 
 ```
-clang -Weverything -Wno-unsafe-buffer-usage <file(s)>
+clang -Weverything -Wno-unsafe-buffer-usage -Wno-padded -Wno-missing-prototypes <file(s)>
+```
+[Debugging](https://lldb.llvm.org/) / [AddressSanitizer](https://github.com/google/sanitizers/wiki/AddressSanitizer) (runtime memory error detection ~ 2x slowdown):
+```
+clang -Weverything -Wno-unsafe-buffer-usage -fsanitize=address -O1 -fno-omit-frame-pointer -g -Wno-padded -Wno-missing-prototypes <file(s)>
 ```
