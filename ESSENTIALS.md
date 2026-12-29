@@ -32,6 +32,16 @@ _Quick reference for C fundamentals_
     ```
 
 
+[Assert](https://en.cppreference.com/c/error/assert)
+--------
+```c
+#include <assert.h>
+
+void assert(int exp);  /* if `exp` evaluates to `0` (false) then function, filename & line num written to stderr */
+                       /* If `NDEBUG` defined `assert` calls have no effect */
+```
+
+
 [Input / Output](https://en.cppreference.com/w/c/io.html)
 ----------------
 
