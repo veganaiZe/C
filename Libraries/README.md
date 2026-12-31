@@ -38,3 +38,9 @@ POSIX Threads
 
 * [Getting Started With POSIX Threads](http://web.archive.org/web/20040607103415id_/http://dis.cs.umass.edu/~wagner/threads_html/tutorial.html)
 * [POSIX Threads (pthreads) for Win32](https://sourceware.org/pthreads-win32/)
+
+
+UTHash
+------
+
+* [uthash homepage](https://troydhanson.github.io/uthash/) - header-only implementations for hash table, linked list, dynamic array, dynamic ring-buffer, intrusive stack and dynamic string _(leetcode compatible)_
