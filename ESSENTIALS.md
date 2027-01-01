@@ -115,8 +115,10 @@ int compare_ints(const void * a, const void * b)
 ```C
 #include <string.h>
 
-char * strncpy(char * dest, const char * src, size_t count );  /* copies upto `count` chars; doesn't include '\0' if `count` reached; returns `dest` */
-size_t strlen(const char * string);  /* counts upto but not including null character '\0'; returns length */
+void * memcpy(void * dest, const void * src, size_t n);  /* copy `n` bytes; returns `dest` */
+
+char * strncpy(char * dest, const char * src, size_t n );  /* copy upto `n` chars; '\0' not included if `n` reached; returns `dest` */
+size_t strlen(const char * string);  /* count upto but not including null character '\0'; returns length */
 ```
 
 
