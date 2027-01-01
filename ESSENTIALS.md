@@ -115,7 +115,8 @@ int compare_ints(const void * a, const void * b)
 ```C
 #include <string.h>
 
-size_t strlen(const char * string);  /* returns length; upto but not including null character '\0' */
+char * strncpy(char * dest, const char * src, size_t count );  /* copies upto `count` chars; doesn't include '\0' if `count` reached; returns `dest` */
+size_t strlen(const char * string);  /* counts upto but not including null character '\0'; returns length */
 ```
 
 
