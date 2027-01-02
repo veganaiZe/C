@@ -44,13 +44,19 @@ void assert(int exp);  /* if `exp` evaluates to `0` (false) then function, filen
 
 [Input / Output](https://en.cppreference.com/w/c/io.html)
 ----------------
-
 * [printf](https://en.cppreference.com/w/c/io/fprintf.html)
+
+
+[Mathematical](https://en.cppreference.com/c/numeric/math)
+-------------
+```c
+int  abs(int n);    /* returns absolute value; most negative INT_MIN is out of INT_MAX range */
+long labs(long n);  /* returns absolute value; most negative LONG_MIN is out of LONG_MAX range */
+```
 
 
 [Memory Management](https://cppreference.net/c/memory.html)
 -------------------
-
 ```C
 #include <stdlib.h>
 
@@ -63,7 +69,6 @@ void * realloc(void * dynamic_memory_block, size_t new_size_bytes);  /* Effectiv
 
 [Preprocessor](https://en.wikipedia.org/wiki/C_preprocessor)
 --------------
-
 * [Header Include Guards](https://en.wikipedia.org/wiki/Include_guard)
     ```C
     #ifndef FILENAME_H
@@ -81,7 +86,6 @@ void * realloc(void * dynamic_memory_block, size_t new_size_bytes);  /* Effectiv
 
 [Search & Sort](https://en.cppreference.com/w/c/algorithm)
 ---------------
-
 ```C
 #include <stdlib.h>
 
@@ -111,7 +115,6 @@ int compare_ints(const void * a, const void * b)
 
 [Strings](https://en.cppreference.com/w/c/string.html)
 ---------
-
 ```C
 #include <string.h>
 
@@ -124,7 +127,6 @@ size_t strlen(const char * string);  /* count upto but not including null charac
 
 Compiler Options
 ----------------
-
 ```
 clang -Weverything -Wno-unsafe-buffer-usage -Wno-padded -Wno-missing-prototypes <file(s)>
 ```
